@@ -1,2 +1,2 @@
-# moviebox
-MovieBox is a mobile-friendly movie app built with React. Browse trending, popular, and upcoming movies, search titles, explore details, watch trailers, and save favorites. Designed with a clean responsive UI for smooth performance on mobile and desktop. Fast, modern, and easy to use entertainment platform.
+# orderNow
+A React-based luxury food delivery web app inspired by 5-star hotel dining, offering curated menus, seamless ordering, and premium-quality service in a fast, responsive interface.
