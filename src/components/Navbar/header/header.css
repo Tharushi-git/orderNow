@@ -1,0 +1,40 @@
+.header{
+    height: 34vw;
+    background: url('../../../assets/header_img.png') no-repeat center;
+    background-size: contain;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    margin-bottom: 30px auto;
+}
+.header-contents{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.5vw;
+    max-width: 50%;
+    bottom: 10%;
+    left: 10vw;
+    animation: alternate 3s fadeIn;
+}
+
+.header-contents h2{
+    font-size: 3.5vw;
+    color: white;
+}
+.header-contents p{
+    font-size: 1vw;
+    color: white;
+}
+
+.header-contents button{
+    background: transparent;
+    font-size: 16px;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: 0.3s ease-in-out;
+}
