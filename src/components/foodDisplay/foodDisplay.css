@@ -1,0 +1,19 @@
+.food-display{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+.food-display h3{
+    font-size: 30px;
+    color: #333;
+    font-weight: 500;
+}
+.food-display-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 30px;
+    gap: 30px;
+    row-gap: 50px;
+}

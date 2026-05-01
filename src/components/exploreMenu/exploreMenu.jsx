@@ -5,7 +5,7 @@ const exploreMenu = ({ category, setCategory }) => {
 
   return (
     <div className='explore-menu' id='explore-menu'>
-        <h1>explore our menu</h1>
+        <h2>Explore our menu</h2>
         <p className='explore-menu-text'>Discover a world of delicious flavors at your fingertips. Browse our carefully curated menu, choose your favorite dishes, and enjoy a seamless ordering experience.</p>
         <div className='explore-menu-list'>
           {menu_list.map((item, index) => {
