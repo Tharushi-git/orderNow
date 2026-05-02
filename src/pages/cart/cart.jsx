@@ -1,7 +1,7 @@
 import React from 'react'
-import './card.css'
+import './cart.css'
 
-const card = () => {
+const cart = () => {
   return (
     <div>
 
@@ -9,4 +9,4 @@ const card = () => {
   )
 }
 
-export default card
+export default cart
