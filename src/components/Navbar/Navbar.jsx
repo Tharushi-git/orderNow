@@ -1,8 +1,9 @@
 import React from 'react'
 import './Navbar.css'
 import { assets } from '../../assets/assets'
+import { Link } from 'react-router-dom';
 
-const Navbar = () => {
+const Navbar = ({ setShowLoginPopup }) => {
 
     const [menuOpen, setMenuOpen] = React.useState("home");   
 
@@ -10,18 +11,18 @@ const Navbar = () => {
     <div className='navbar'>
         <img src={assets.logo} alt="" className="logo"/>
         <ul className="navbar-menu">
-            <li className={menuOpen=== "home" ? "active" : ""} onClick={() => setMenuOpen("home")}>home</li>
-            <li className={menuOpen=== "menu" ? "active" : ""} onClick={() => setMenuOpen("menu")}>menu</li>
-            <li className={menuOpen=== "mobile-app" ? "active" : ""} onClick={() => setMenuOpen("mobile-app")}>mobile-app</li>
-            <li className={menuOpen=== "contact us" ? "active" : ""} onClick={() => setMenuOpen("contact us")}>contact us</li>
+            <Link to='/' className={menuOpen=== "home" ? "active" : ""} onClick={() => setMenuOpen("home")}>home</Link>
+            <a href='#explore-menu' className={menuOpen=== "menu" ? "active" : ""} onClick={() => setMenuOpen("menu")}>menu</a>
+            <a href='#app-download' className={menuOpen=== "mobile-app" ? "active" : ""} onClick={() => setMenuOpen("mobile-app")}>mobile-app</a>
+            <a href='#footer' className={menuOpen=== "contact us" ? "active" : ""} onClick={() => setMenuOpen("contact us")}>contact us</a>
         </ul>
         <div className="navbar-right">
             <img src={assets.search_icon} alt="" />
             <div className='navbar-search-icon'>
-                <img src={assets.basket_icon} alt="" />
+                <Link to='/cart'><img src={assets.basket_icon} alt="" /></Link>
                 <div className="dot"></div>
             </div>
-            <button>sign in</button>
+            <button onClick={() => setShowLoginPopup(true)}>sign in</button>
         </div>
     </div>
   )

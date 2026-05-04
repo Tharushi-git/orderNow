@@ -30,11 +30,10 @@ const Footer = () => {
                     <li>123 Main Street, City, Country</li>
                     <li>+1 (123) 456-7890</li>
                 </ul>
-                
             </div>
-            <hr />
-            <p className="footer-copyright">&copy; 2023 Order Now, All rights reserved.</p>
         </div>
+        <hr />
+        <p className="footer-copyright">&copy; 2023 Order Now, All rights reserved.</p>
     </footer>
   )
 }

@@ -62,3 +62,97 @@
     top: -4px;
     right: -4px;
 }
+
+@media (max-width: 1000px) {
+    .navbar .logo {
+        width: 150px;
+    }
+    .navbar-menu {
+        gap: 20px;
+        font-size: 17px;
+    }
+    .navbar-right {
+        gap: 15px;
+    }
+    .navbar-right img {
+        width: 20px;
+        height: 20px;
+    }
+    .navbar-right button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 900px) {
+    .navbar .logo {
+        width: 150px;
+    }
+    .navbar-menu {
+        gap: 15px;
+        font-size: 16px;
+    }
+    .navbar-right {
+        gap: 15px;
+    }
+    .navbar-right img {
+        width: 20px;
+        height: 20px;
+    }
+    .navbar-right button {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-wrap: wrap;
+        row-gap: 10px;
+    }
+
+    .navbar .logo {
+        width: 130px;
+        height: 60px;
+    }
+
+    .navbar-menu {
+        order: 3;
+        width: 100%;
+        gap: 14px;
+        font-size: 14px;
+        white-space: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+        scrollbar-width: none;
+    }
+
+    .navbar-menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .navbar-right {
+        gap: 12px;
+    }
+
+    .navbar-right img {
+        width: 18px;
+        height: 18px;
+    }
+
+    .navbar-right button {
+        padding: 5px 10px;
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 420px) {
+    .navbar-menu {
+        font-size: 13px;
+        gap: 12px;
+    }
+
+    .navbar-right {
+        gap: 8px;
+    }
+}

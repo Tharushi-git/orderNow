@@ -56,3 +56,39 @@
     padding: 2px;
     margin-top: 6px;
 }
+
+@media (max-width: 900px) {
+    .explore-menu {
+        padding: 12px;
+    }
+
+    .explore-menu h3 {
+        font-size: 36px;
+    }
+
+    .explore-menu-list {
+        gap: 18px;
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 600px) {
+    .explore-menu h3 {
+        font-size: 28px;
+    }
+
+    .explore-menu-text {
+        font-size: 14px;
+        text-align: left;
+    }
+
+    .explore-menu-list-item img {
+        min-width: 66px;
+    }
+
+    .explore-menu-list-item p {
+        font-size: 14px;
+    }
+}
