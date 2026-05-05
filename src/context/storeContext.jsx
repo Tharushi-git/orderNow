@@ -27,6 +27,14 @@ const StoreContextProvider = (props) => {
         });
     }
 
+    const getTotalCartAmount = () => {
+        return Object.keys(cartItems).reduce((total, id) => {
+            const itemInfo = food_list.find((item) => String(item._id) === String(id));
+            if (!itemInfo) return total;
+            return total + (Number(itemInfo.price) || 0) * (Number(cartItems[id]) || 0);
+        }, 0);
+    }
+
     useEffect(() => {
         const savedCartItems = localStorage.getItem('cartItems');
         if (savedCartItems) {
@@ -42,7 +50,8 @@ const StoreContextProvider = (props) => {
         food_list,
         cartItems,
         addToCart,
-        removeFromCart
+        removeFromCart,
+        getTotalCartAmount,
     };
     return (
         <StoreContext.Provider value={contextValue}>
