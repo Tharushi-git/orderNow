@@ -1,0 +1,50 @@
+.food-display{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    margin-top: 20px;
+}
+.food-display h3{
+    font-size: 30px;
+    color: #333;
+    font-weight: 500;
+}
+.food-display-list{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin-top: 30px;
+    gap: 30px;
+    row-gap: 50px;
+}
+
+@media (max-width: 1000px) {
+    .food-display-list {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        row-gap: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+    .food-display {
+        padding: 12px;
+    }
+
+    .food-display h3 {
+        font-size: 24px;
+    }
+
+    .food-display-list {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        row-gap: 22px;
+        margin-top: 16px;
+    }
+}
+
+@media (max-width: 430px) {
+    .food-display-list {
+        grid-template-columns: 1fr;
+    }
+}
