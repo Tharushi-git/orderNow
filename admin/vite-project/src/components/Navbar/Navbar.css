@@ -1,0 +1,30 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    max-width: 1240px;
+    margin: 14px auto 0;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #ececec;
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+}
+.navbar .navbar-logo{
+    width: 150px;
+    height: 56px;
+    object-fit: contain;
+}
+.navbar .profile{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #f05a28;
+}
+
+@media (max-width: 900px){
+    .navbar{
+        margin: 10px 12px 0;
+    }
+}
