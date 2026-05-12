@@ -1,7 +1,7 @@
 import React from 'react'
 import './Navbar.css'
 import { assets } from '../../assets/assets'
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { StoreContext } from '../../context/storeContext'
 
 const Navbar = ({ setShowLoginPopup }) => {
@@ -9,6 +9,29 @@ const Navbar = ({ setShowLoginPopup }) => {
     const [menuOpen, setMenuOpen] = React.useState("home");   
     const { cartItems } = React.useContext(StoreContext);
     const cartCount = Object.values(cartItems).reduce((total, count) => total + count, 0);
+    const [isLoggedIn, setIsLoggedIn] = React.useState(false);
+
+    React.useEffect(() => {
+        const update = () => setIsLoggedIn(!!localStorage.getItem('token'));
+        update();
+        const onStorage = (e) => { if (e.key === 'token') update(); };
+        const onAuth = () => update();
+        window.addEventListener('storage', onStorage);
+        window.addEventListener('authChanged', onAuth);
+        return () => {
+            window.removeEventListener('storage', onStorage);
+            window.removeEventListener('authChanged', onAuth);
+        };
+    }, []);
+
+    const navigate = useNavigate();
+
+    const handleLogout = () => {
+        localStorage.removeItem('token');
+        window.dispatchEvent(new Event('authChanged'));
+        setIsLoggedIn(false);
+        navigate('/');
+    };
 
   return (
     <div className='navbar'>
@@ -25,7 +48,19 @@ const Navbar = ({ setShowLoginPopup }) => {
                 <Link to='/cart'><img src={assets.basket_icon} alt="" /></Link>
                 {cartCount > 0 && <div className="dot">{cartCount}</div>}
             </div>
-            <button onClick={() => setShowLoginPopup(true)}>sign in</button>
+
+            {/* profile / auth icons */}
+            {!isLoggedIn ? (
+                <button className="icon-button" onClick={() => setShowLoginPopup(true)} title="Sign in">
+                    <img src={assets.profile_icon} alt="profile" className="navbar-icon" />
+                </button>
+            ) : (
+                <button className="icon-button" onClick={handleLogout} title="Logout">
+                    <img src={assets.logout_icon} alt="logout" className="navbar-icon" />
+                </button>
+            )}
+
+            {/* removed duplicate text sign-in button; profile icon opens popup when logged out */}
         </div>
     </div>
   )

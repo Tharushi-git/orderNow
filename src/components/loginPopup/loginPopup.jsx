@@ -28,6 +28,8 @@ const loginPopup = ({ setShowLoginPopup }) => {
             if (res.ok && result && result.success) {
                 if (result.token) {
                     localStorage.setItem("token", result.token);
+                    // notify other components (Navbar) that auth state changed
+                    window.dispatchEvent(new Event('authChanged'));
                 }
                 setStatus({
                     type: "success",
