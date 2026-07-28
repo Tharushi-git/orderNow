@@ -146,6 +146,30 @@
     }
 }
 
+/* auth icons */
+.navbar-user-icon { display: flex; gap: 8px; align-items: center; }
+.navbar-icon { width: 28px; height: 28px; object-fit: contain; border-radius: 0; }
+.navbar-right .icon-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    border-radius: 0;
+}
+.navbar-right .icon-button:hover,
+.navbar-right .icon-button:active,
+.navbar-right .icon-button:focus {
+    background: transparent;
+    color: inherit;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+.navbar-icon-link img { display: inline-block; }
+
 @media (max-width: 420px) {
     .navbar-menu {
         font-size: 13px;

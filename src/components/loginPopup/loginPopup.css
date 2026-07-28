@@ -54,6 +54,22 @@
     font-size: 14px;
     transition: border-color 0.2s ease;
 }
+.login-popup-message{
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.login-popup-message-success{
+    background: #edf8ef;
+    color: #23703d;
+    border: 1px solid #b9e3c4;
+}
+.login-popup-message-error{
+    background: #fff1f1;
+    color: #b42318;
+    border: 1px solid #f5c2c7;
+}
 .login-popup-container button{
     background-color: #ff6347;
     color: white;

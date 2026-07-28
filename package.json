@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "server": "npm --prefix backend run server",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
